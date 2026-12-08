@@ -59,12 +59,12 @@ export function About({ theme, setShowContactForm }) {
         {/* Quick Stats - Hanging Staggered Alignment on Desktop */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-gray-700/60">
           <div className={`${theme.surface} p-4 rounded-xl border ${theme.border} transition-all duration-300 hover:-translate-y-2 ${theme.glow}`}>
-            <div className={`text-2xl font-extrabold ${theme.accent}`}>5+</div>
+            <div className={`text-2xl font-extrabold ${theme.accent}`}>2+</div>
             <div className={`text-xs ${theme.textSecondary}`}>Projects Built</div>
           </div>
 
           <div className={`${theme.surface} p-4 rounded-xl border ${theme.border} sm:translate-y-2 transition-all duration-300 hover:-translate-y-1 ${theme.glow}`}>
-            <div className={`text-2xl font-extrabold ${theme.accent}`}>13+</div>
+            <div className={`text-2xl font-extrabold ${theme.accent}`}>MERN Stack & REST APIs</div>
             <div className={`text-xs ${theme.textSecondary}`}>Full-Stack Technologies</div>
           </div>
 
