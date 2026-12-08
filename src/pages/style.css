@@ -1,0 +1,63 @@
+/* [MODIFIED] Added custom keyframe animations for typing, hide-and-cover reveal, floating/flow, and smooth transitions */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* [ADDED] Hide and Cover curtain reveal animation */
+@keyframes hideAndCover {
+  0% {
+    clip-path: inset(0 100% 0 0);
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  50% {
+    clip-path: inset(0 20% 0 0);
+    opacity: 0.7;
+  }
+  100% {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* [ADDED] Continuous gentle flow / float animation */
+@keyframes floatFlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(1.5deg);
+  }
+}
+/* [ADDED] Slide-in from left and right */
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.animate-hide-cover {
+  animation: hideAndCover 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-float-flow {
+  animation: floatFlow 4s ease-in-out infinite;
+}
+
+.animate-slide-left {
+  animation: slideInLeft 0.7s ease-out forwards;
+}
+
+.animate-slide-right {
+  animation: slideInRight 0.7s ease-out forwards;
+}
