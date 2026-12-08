@@ -7,7 +7,7 @@ export function Contact({ showContactForm, setShowContactForm, theme }) {
 
   // =========================================================================
   // NODEMAILER BACKEND API ENDPOINT
-  const NODEMAILER_API_URL = import.meta.env.VITE_API_URL;
+  const NODEMAILER_API_URL = import.meta.env.VITE_API_URL || "https://portfolio-backend-mail.onrender.com/api/contact";
   // =========================================================================
 
   const handleChange = (e) => {
