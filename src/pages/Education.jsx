@@ -2,13 +2,13 @@ import React from "react";
 
 export function Education({ theme }) {
   const degrees = [
-    // {
-    //   title: "Master of Computer Applications (MCA)",
-    //   cgpa: "CGPA: 8.99",
-    //   institution: "Shri Ramswaroop Memorial University, Lucknow",
-    //   period: "2024 - 2026",
-    //   highlights: "Data Structures, DBMS, Operating Systems, Computer Networks, Python & System Design"
-    // },
+    {
+      title: "Master of Computer Applications (MCA)",
+      cgpa: "CGPA: 8.99",
+      institution: "Shri Ramswaroop Memorial University, Lucknow",
+      period: "2024 - 2026",
+      highlights: "Data Structures, DBMS, Operating Systems, Computer Networks, Python & System Design"
+    },
     {
       title: "Bachelor of Science (CS & Mathematics)",
       cgpa: "CGPA: 7.2",
