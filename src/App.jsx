@@ -86,7 +86,7 @@ function App() {
         {/* Container to center content with responsive spacing */}
         <div className="max-w-6xl mx-auto space-y-16 md:space-y-24">
 
-          <BrowserRouter>
+          <BrowserRouter basename={import.meta.env.BASE_URL}>
             <Routes>
               <Route path='/' element={
                 <>
